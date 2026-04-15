@@ -2,6 +2,11 @@
 
 A robust backend REST API designed to ingest, sanitize, and reconcile cryptocurrency transactions between user diaries and official exchange exports. 
 
+🌍 **Live API Base URL:** `https://koinx-reconciliation-engine.onrender.com/`
+📦 **GitHub Repository:** `https://github.com/harshtadas8/koinx-reconciliation-engine`
+
+*(Note: The API is hosted on a free Render instance. It may take 30-50 seconds to "wake up" upon the first request).*
+
 ## 🏗️ Architecture & Tech Stack
 - **Runtime:** Node.js
 - **Framework:** Express.js
@@ -12,10 +17,11 @@ A robust backend REST API designed to ingest, sanitize, and reconcile cryptocurr
 
 **1. Clone the repository and install dependencies:**
 \`\`\`bash
-git clone <your-github-repo-url>
-cd koinx-backend
+git clone https://github.com/harshtadas8/koinx-reconciliation-engine.git
+cd koinx-reconciliation-engine
 npm install
 \`\`\`
+
 
 **2. Environment Variables:**
 Create a `.env` file in the root directory.
